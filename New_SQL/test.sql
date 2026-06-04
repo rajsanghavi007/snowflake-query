@@ -1,3 +1,5 @@
-select * from DB_PDP_UNIVERSITY_OF_NORTHERN_IOWA___CEDAR_FALLS__IA_10299.PDP_UG_ANALYTICS.CONTACT_STREAMS 
-where contact_key = '80c7c3fc-7918-4337-bd7e-9a6c61d33762'
+select contact_key  , first_audience , first_marketing_activity_fiscal_year from DB_PDP_UNIVERSITY_OF_NORTHERN_IOWA___CEDAR_FALLS__IA_10299.PDP_UG_ANALYTICS.CONTACT_STREAMS 
+where first_marketing_activity_fiscal_year = 2025
+
+
  
