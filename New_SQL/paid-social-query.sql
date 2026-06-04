@@ -15,7 +15,7 @@ SELECT
 FROM pdp_contacts.acs__contacts
 WHERE eab_contact_type = 'Student'
   AND stu_funnel_stage_calc IN ('Prospect', 'Inquiry', 'Started Applicant')
-  AND stu_hs_grad_year_calc = '2026'
+  AND stu_hs_grad_year_calc = '2027'
   AND (is_deleted = FALSE OR is_deleted IS NULL);
 
 /*
@@ -35,7 +35,7 @@ SELECT
 FROM pdp_contacts.acs__contacts
 WHERE eab_contact_type = 'Parent/Guardian'
   AND stu_funnel_stage_calc IN ('Prospect', 'Inquiry', 'Started Applicant')
-  AND stu_hs_grad_year_calc = '2026'
+  AND stu_hs_grad_year_calc = '2027'
   AND (is_deleted = FALSE OR is_deleted IS NULL);
 
 
@@ -189,7 +189,7 @@ LEFT JOIN (
     ON ac.acs_contact_id = dr.acs_contact_id
 WHERE ac.eab_contact_type = 'Student'      
   AND ac.stu_funnel_stage_calc = 'Uncommitted Admit'
-  AND ac.stu_hs_grad_year_calc = 2026
+  AND ac.stu_hs_grad_year_calc = 2027
   AND (ac.is_deleted = FALSE OR ac.is_deleted IS NULL)
   AND (dr.latest_yield_dsm_response IS NULL        -- include no response
        OR dr.latest_yield_dsm_response != 'No');    -- exclude explicit 'No' responses
